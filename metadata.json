@@ -1,0 +1,6 @@
+{
+  "name": "Desi Jarvis",
+  "description": "Futuristic AI personal voice assistant supporting Hindi, Hinglish, and English with Gemini AI, safe phone controls, and online search.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

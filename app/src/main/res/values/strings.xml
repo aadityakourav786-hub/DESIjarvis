@@ -1,0 +1,20 @@
+<resources>
+    <string name="app_name">Desi Jarvis</string>
+    <string name="subtitle_core">AI PERSONAL ASSISTANT</string>
+    <string name="wake_word_phrase">Hello Radhe Radhe Bhai</string>
+    <string name="tab_core">Core</string>
+    <string name="tab_controls">Systems</string>
+    <string name="tab_security">Security</string>
+    <string name="status_online">ONLINE · GEMINI</string>
+    <string name="status_offline">OFFLINE CORE</string>
+    <string name="safe_mode_on">SAFE MODE ON</string>
+    <string name="safe_mode_off">SAFE MODE OFF</string>
+    <string name="cd_mic_button">Activate voice command</string>
+    <string name="cd_send_button">Send message</string>
+    <string name="cd_voice_toggle">Toggle voice output</string>
+    <string name="cd_wake_toggle">Toggle wake word listener</string>
+    <string name="cd_clear_chat">Clear conversation history</string>
+    <string name="cd_jarvis_core">Desi Jarvis animated AI core</string>
+    <string name="mic_permission_rationale">Microphone access is used only when you tap the mic or enable foreground wake word detection.</string>
+    <string name="input_placeholder">Boliye ya type kijiye (Hindi / Hinglish / English)…</string>
+</resources>
